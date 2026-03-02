@@ -1,0 +1,180 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: navajowhite;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #222;
+  color: white;
+  padding: 15px 30px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.logo {
+  color: #00adb5;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: #ffd700;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+/* section */
+
+.section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+  font-size: 17px;
+  line-height: 1.8;
+  word-spacing: 2px;
+}
+
+#education h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 30px;
+}
+
+#Projects h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 30px;
+}
+
+.card-1 {
+  background: #f4f4f4;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+.card-2 {
+  background: #f4f4f4;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+/* Skills */
+
+#skills h2 {
+  text-align: center;
+  font-size: 30px;
+}
+
+.skills-list {
+  margin-top: 30px;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.skills-list li {
+  list-style: none;
+  margin-top: 20px;
+  background: #00adb5;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+#hobbies h2 {
+  text-align: center;
+  font-size: 30px;
+}
+
+.hobbies-list {
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.hobbies-list li {
+  list-style: none;
+  margin-top: 20px;
+  background: #00adb5;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/*form*/
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input,
+textarea,
+button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  background: #00adb5;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Footer */
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    display: flex;
+    flex-direction: column;
+    
+  }
+
+  .section ul li {
+    display: block;
+    flex-direction: column;
+  }
+}
